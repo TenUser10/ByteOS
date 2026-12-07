@@ -8,6 +8,9 @@ void print_prompt();
 void exec_cmd(const char* buf, int len);
 void open_textwall_file(const char* name, int name_len);
 void list_textwall_files();
+void open_calculaty();
+void print_rtc_time();
+void reboot_system();
 
 static int cursor_x = 0;
 static int cursor_y = 0;
@@ -231,6 +234,182 @@ static void save_file_content(int idx, int dlen) {
     save_index();
 }
 
+static void print_int(int val) {
+    if (val == 0) {
+        put_char('0');
+        return;
+    }
+    if (val < 0) {
+        put_char('-');
+        val = -val;
+    }
+    char digits[12];
+    int n = 0;
+    while (val > 0 && n < 12) {
+        digits[n++] = (char)('0' + (val % 10));
+        val /= 10;
+    }
+    for (int i = n - 1; i >= 0; i--) {
+        put_char(digits[i]);
+    }
+}
+
+static void eval_expr(const char* buf, int len) {
+    int i = 0;
+    while (i < len && buf[i] == ' ') {
+        i++;
+    }
+    if (i >= len) {
+        return;
+    }
+
+    int a = 0;
+    int has_a = 0;
+    while (i < len && buf[i] >= '0' && buf[i] <= '9') {
+        a = a * 10 + (buf[i] - '0');
+        has_a = 1;
+        i++;
+    }
+
+    while (i < len && buf[i] == ' ') {
+        i++;
+    }
+    if (!has_a || i >= len) {
+        put_char('E'); put_char('r'); put_char('r'); put_char('\n');
+        return;
+    }
+
+    char op = buf[i];
+    i++;
+
+    while (i < len && buf[i] == ' ') {
+        i++;
+    }
+
+    int b = 0;
+    int has_b = 0;
+    while (i < len && buf[i] >= '0' && buf[i] <= '9') {
+        b = b * 10 + (buf[i] - '0');
+        has_b = 1;
+        i++;
+    }
+
+    if (!has_b) {
+        put_char('E'); put_char('r'); put_char('r'); put_char('\n');
+        return;
+    }
+
+    if (op == '+') {
+        print_int(a + b);
+        put_char('\n');
+    }
+    else if (op == '-') {
+        print_int(a - b);
+        put_char('\n');
+    }
+    else if (op == '*') {
+        print_int(a * b);
+        put_char('\n');
+    }
+    else if (op == '/') {
+        if (b == 0) {
+            put_char('D'); put_char('i'); put_char('v'); put_char('0'); put_char('\n');
+        }
+        else {
+            print_int(a / b);
+            put_char('\n');
+        }
+    }
+    else {
+        put_char('E'); put_char('r'); put_char('r'); put_char('\n');
+    }
+}
+
+void open_calculaty() {
+    clear_screen();
+    put_char('C'); put_char('A'); put_char('L'); put_char('C'); put_char('U'); put_char('L'); put_char('A'); put_char('T'); put_char('Y');
+    put_char(' '); put_char('['); put_char('E'); put_char('S'); put_char('C'); put_char('='); put_char('E'); put_char('X'); put_char('I'); put_char('T'); put_char(']');
+    put_char('\n');
+    put_char('='); put_char(' ');
+
+    char line[32];
+    int line_len = 0;
+
+    while (true) {
+        char c = read_key();
+        if (c == 27) {
+            clear_screen();
+            return;
+        }
+        else if (c == '\n') {
+            put_char('\n');
+            eval_expr(line, line_len);
+            line_len = 0;
+            put_char('='); put_char(' ');
+        }
+        else if (c == '\b') {
+            if (line_len > 0) {
+                line_len--;
+                put_char('\b');
+            }
+        }
+        else {
+            if (line_len < 31) {
+                line[line_len++] = c;
+                put_char(c);
+            }
+        }
+    }
+}
+
+static unsigned char read_cmos(unsigned char reg) {
+    outb(0x70, reg);
+    return inb(0x71);
+}
+
+static unsigned char bcd_to_bin(unsigned char val) {
+    return (unsigned char)((val & 0x0F) + ((val >> 4) * 10));
+}
+
+static void print_2digits(unsigned char v) {
+    put_char((char)('0' + (v / 10)));
+    put_char((char)('0' + (v % 10)));
+}
+
+void print_rtc_time() {
+    while ((read_cmos(0x0A) & 0x80) != 0) {
+    }
+    unsigned char sec = read_cmos(0x00);
+    unsigned char min = read_cmos(0x02);
+    unsigned char hr = read_cmos(0x04);
+    unsigned char status_b = read_cmos(0x0B);
+
+    if ((status_b & 0x04) == 0) {
+        sec = bcd_to_bin(sec);
+        min = bcd_to_bin(min);
+        hr = bcd_to_bin(hr);
+    }
+
+    print_2digits(hr);
+    put_char(':');
+    print_2digits(min);
+    put_char(':');
+    print_2digits(sec);
+    put_char('\n');
+}
+
+void reboot_system() {
+    for (int i = 0; i < 100000; i++) {
+        if ((inb(0x64) & 0x02) == 0) {
+            break;
+        }
+    }
+    outb(0x64, 0xFE);
+    while (true) {
+        asm volatile ("hlt");
+    }
+}
+
 extern "C" void byteos_main() {
     clear_screen();
     flush_kbd_buffer();
@@ -404,7 +583,12 @@ void exec_cmd(const char* buf, int len) {
         put_char('h'); put_char('e'); put_char('l'); put_char('p'); put_char(' ');
         put_char('v'); put_char('e'); put_char('r'); put_char(' ');
         put_char('c'); put_char('l'); put_char('e'); put_char('a'); put_char('r'); put_char(' ');
-        put_char('t'); put_char('e'); put_char('x'); put_char('t'); put_char('w'); put_char('a'); put_char('l'); put_char('l'); put_char('\n');
+        put_char('t'); put_char('e'); put_char('x'); put_char('t'); put_char('w'); put_char('a'); put_char('l'); put_char('l'); put_char(' ');
+        put_char('c'); put_char('a'); put_char('l'); put_char('c'); put_char('u'); put_char('l'); put_char('a'); put_char('t'); put_char('y'); put_char(' ');
+        put_char('e'); put_char('c'); put_char('h'); put_char('o'); put_char(' ');
+        put_char('t'); put_char('i'); put_char('m'); put_char('e'); put_char(' ');
+        put_char('i'); put_char('n'); put_char('f'); put_char('o'); put_char(' ');
+        put_char('r'); put_char('e'); put_char('b'); put_char('o'); put_char('o'); put_char('t'); put_char('\n');
     }
     else if (len == 3 && buf[0] == 'v' && buf[1] == 'e' && buf[2] == 'r') {
         put_char('B'); put_char('y'); put_char('t'); put_char('e'); put_char('O'); put_char('S'); put_char(' ');
@@ -413,6 +597,28 @@ void exec_cmd(const char* buf, int len) {
     }
     else if (len == 5 && buf[0] == 'c' && buf[1] == 'l' && buf[2] == 'e' && buf[3] == 'a' && buf[4] == 'r') {
         clear_screen();
+    }
+    else if (len == 9 && buf[0] == 'c' && buf[1] == 'a' && buf[2] == 'l' && buf[3] == 'c' &&
+        buf[4] == 'u' && buf[5] == 'l' && buf[6] == 'a' && buf[7] == 't' && buf[8] == 'y') {
+        open_calculaty();
+    }
+    else if (len == 4 && buf[0] == 't' && buf[1] == 'i' && buf[2] == 'm' && buf[3] == 'e') {
+        print_rtc_time();
+    }
+    else if (len == 4 && buf[0] == 'i' && buf[1] == 'n' && buf[2] == 'f' && buf[3] == 'o') {
+        put_char('3'); put_char('2'); put_char('-'); put_char('b'); put_char('i'); put_char('t'); put_char(' ');
+        put_char('P'); put_char('M'); put_char(' '); put_char('V'); put_char('G'); put_char('A'); put_char(' ');
+        put_char('A'); put_char('T'); put_char('A'); put_char('\n');
+    }
+    else if (len == 6 && buf[0] == 'r' && buf[1] == 'e' && buf[2] == 'b' &&
+        buf[3] == 'o' && buf[4] == 'o' && buf[5] == 't') {
+        reboot_system();
+    }
+    else if (len > 5 && buf[0] == 'e' && buf[1] == 'c' && buf[2] == 'h' && buf[3] == 'o' && buf[4] == ' ') {
+        for (int i = 5; i < len; i++) {
+            put_char(buf[i]);
+        }
+        put_char('\n');
     }
     else if (len == 8 && buf[0] == 't' && buf[1] == 'e' && buf[2] == 'x' && buf[3] == 't' &&
         buf[4] == 'w' && buf[5] == 'a' && buf[6] == 'l' && buf[7] == 'l') {

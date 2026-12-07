@@ -53,7 +53,8 @@ static char read_key() {
             if (sc == 0x0A) return '9';
             if (sc == 0x0B) return '0';
             if (sc == 0x0C) return '-';
-            if (sc == 0x0D) return '=';
+            if (sc == 0x0D) return '+';
+            if (sc == 0x37) return '*';
             if (sc == 0x10) return 'q';
             if (sc == 0x11) return 'w';
             if (sc == 0x12) return 'e';
@@ -73,6 +74,7 @@ static char read_key() {
             if (sc == 0x24) return 'j';
             if (sc == 0x25) return 'k';
             if (sc == 0x26) return 'l';
+            if (sc == 0x27) return ';';
             if (sc == 0x2C) return 'z';
             if (sc == 0x2D) return 'x';
             if (sc == 0x2E) return 'c';
