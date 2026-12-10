@@ -3,28 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kernel\\kernel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\keyboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kernel\\keyboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\run.bat||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:run.bat||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\make_iso.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:make_iso.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kernel\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\disk.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -35,8 +23,32 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:boot\\boot.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kernel\\kernel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\run.bat||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:run.bat||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel_entry.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kernel\\kernel_entry.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\link.ld||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kernel\\link.ld||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\keyboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:kernel\\keyboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\make_iso.py||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:make_iso.py||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\switch_pm.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -74,33 +86,161 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "index.html",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\index.html",
-              "RelativeDocumentMoniker": "index.html",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\index.html",
-              "RelativeToolTip": "index.html",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAgwHYAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-06T05:37:25.446Z",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-10T12:14:40.261Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\README.md",
+              "RelativeDocumentMoniker": "kernel\\README.md",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\README.md",
+              "RelativeToolTip": "kernel\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-10T12:14:34.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "link.ld",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\link.ld",
+              "RelativeDocumentMoniker": "kernel\\link.ld",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\link.ld",
+              "RelativeToolTip": "kernel\\link.ld",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-10T11:08:32.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "run.bat",
               "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\run.bat",
               "RelativeDocumentMoniker": "run.bat",
               "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\run.bat",
               "RelativeToolTip": "run.bat",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABYAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCAAAAAJAAAAAAAAAA==",
               "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFjSURBVDhPY6AI/P//n7G1s\u002Bc/lEsWYILSRANbaysUmgHkgl\u002B/fpGFQXqxuuDkyZMMEydOBNOEAIYBixYvZhARl2QIiohi4BeTYJg\u002BcxZUBjtAMeDSpUsM1rb2DEoKcgwnDx9kUFOQZ7BxcQeL4wIoBuzfv5\u002BBjZOTYe2aNQyRkZEM69auYWBjY2VYv3UHw4otuxl2HzzK8OPHD6hqCEAxwNHRkeHrt28MQcEhDMuXL2cIANLP33xgUPdNYdB3dGN4JajGcPrSVahqCEAxQE9Pj\u002BHE4UMMV\u002B89ZNC1tGW4dOcBw7kzZxn0lYQZLj/5zGCoLMrw9NU7qGoIwAjEhLhYhm9vXjDsWLOC4fe7lwxm\u002BloMl\u002B69ZdCV4WW4cO8Ng4meNlQlBLBAaRRgbm4OxiAA8vOPU2cZLj34xqCnpswgIyYFFocBDBegAw4ODgYXO2uGcB9XBh01JTAfGVCcFwYaMDAAABi9qE6NKlarAAAAAElFTkSuQmCC",
               "WhenOpened": "2026-12-04T06:14:01.892Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
+              "Title": "disk.asm",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\disk.asm",
+              "RelativeDocumentMoniker": "boot\\disk.asm",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\disk.asm",
+              "RelativeToolTip": "boot\\disk.asm",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwB4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T06:11:24.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "keyboard.h",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\keyboard.h",
+              "RelativeDocumentMoniker": "kernel\\keyboard.h",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\keyboard.h",
+              "RelativeToolTip": "kernel\\keyboard.h",
+              "ViewState": "AgIAALYAAAAAAAAAAAAuwL8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-04T06:08:17.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "kernel.cpp",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel.cpp",
+              "RelativeDocumentMoniker": "kernel\\kernel.cpp",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel.cpp",
+              "RelativeToolTip": "kernel\\kernel.cpp",
+              "ViewState": "AgIAAO4DAAAAAAAAAAAqwAUEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-04T06:08:51.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\index.html",
+              "RelativeDocumentMoniker": "index.html",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\index.html",
+              "RelativeToolTip": "index.html",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAQwKkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-06T05:37:25.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "print_16.asm",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\print_16.asm",
+              "RelativeDocumentMoniker": "boot\\print_16.asm",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\print_16.asm",
+              "RelativeToolTip": "boot\\print_16.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T06:10:56.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "boot.asm",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\boot.asm",
+              "RelativeDocumentMoniker": "boot\\boot.asm",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\boot.asm",
+              "RelativeToolTip": "boot\\boot.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T06:07:16.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "kernel_entry.asm",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel_entry.asm",
+              "RelativeDocumentMoniker": "kernel\\kernel_entry.asm",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel_entry.asm",
+              "RelativeToolTip": "kernel\\kernel_entry.asm",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T06:13:21.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "gdt.asm",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\gdt.asm",
+              "RelativeDocumentMoniker": "boot\\gdt.asm",
+              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\gdt.asm",
+              "RelativeToolTip": "boot\\gdt.asm",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T06:11:43.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "print_32.asm",
               "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\print_32.asm",
               "RelativeDocumentMoniker": "boot\\print_32.asm",
@@ -113,68 +253,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "gdt.asm",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\gdt.asm",
-              "RelativeDocumentMoniker": "boot\\gdt.asm",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\gdt.asm",
-              "RelativeToolTip": "boot\\gdt.asm",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBkAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-04T06:11:43.833Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "disk.asm",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\disk.asm",
-              "RelativeDocumentMoniker": "boot\\disk.asm",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\disk.asm",
-              "RelativeToolTip": "boot\\disk.asm",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBIAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-04T06:11:24.236Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "print_16.asm",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\print_16.asm",
-              "RelativeDocumentMoniker": "boot\\print_16.asm",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\print_16.asm",
-              "RelativeToolTip": "boot\\print_16.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-04T06:10:56.599Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "keyboard.h",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\keyboard.h",
-              "RelativeDocumentMoniker": "kernel\\keyboard.h",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\keyboard.h",
-              "RelativeToolTip": "kernel\\keyboard.h",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAuwFsAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-04T06:08:17.269Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "kernel.cpp",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel.cpp",
-              "RelativeDocumentMoniker": "kernel\\kernel.cpp",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel.cpp",
-              "RelativeToolTip": "kernel\\kernel.cpp",
-              "ViewState": "AgIAAGUCAAAAAAAAAAAuwHoCAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-04T06:08:51.696Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "make_iso.py",
               "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\make_iso.py",
               "RelativeDocumentMoniker": "make_iso.py",
@@ -186,7 +264,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 10,
               "Title": ".gitignore",
               "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\.gitignore",
               "RelativeDocumentMoniker": ".gitignore",
@@ -198,19 +276,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "boot.asm",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\boot.asm",
-              "RelativeDocumentMoniker": "boot\\boot.asm",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\boot.asm",
-              "RelativeToolTip": "boot\\boot.asm",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-04T06:07:16.848Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "switch_pm.asm",
               "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\boot\\switch_pm.asm",
               "RelativeDocumentMoniker": "boot\\switch_pm.asm",
@@ -222,19 +288,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "kernel_entry.asm",
-              "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel_entry.asm",
-              "RelativeDocumentMoniker": "kernel\\kernel_entry.asm",
-              "ToolTip": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\kernel_entry.asm",
-              "RelativeToolTip": "kernel\\kernel_entry.asm",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-04T06:13:21.12Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "io.h",
               "DocumentMoniker": "C:\\Users\\Administrator\\Documents\\GitHub\\ByteOS\\kernel\\io.h",
               "RelativeDocumentMoniker": "kernel\\io.h",
