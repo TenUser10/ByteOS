@@ -1,30 +1,31 @@
 load_kernel:
     pusha
-    push dx
-    mov ah, 0x02
-    mov al, 24
-    mov ch, 0x00
-    mov dh, 0x00
-    mov cl, 0x02
+    mov ax, 0x0e31
+    int 0x10
+
+    mov si, dap
+    mov ah, 0x42
     mov dl, [BOOT_DRIVE]
-    mov bx, KERNEL_OFFSET
     int 0x13
     jc .disk_error
-    pop dx
-    cmp al, 24
-    jne .sectors_error
+
+    mov ax, 0x0e32
+    int 0x10
     popa
     ret
+
 .disk_error:
-    pop dx
     mov bx, MSG_DISK_ERR
     call print_16
     jmp $
-.sectors_error:
-    pop dx
-    mov bx, MSG_SEC_ERR
-    call print_16
-    jmp $
+
+align 4
+dap:
+    db 0x10
+    db 0x00
+    dw 48
+    dw KERNEL_OFFSET
+    dw 0x0000
+    dq 1
 
 MSG_DISK_ERR db "Disk read error", 0
-MSG_SEC_ERR db "Sector count mismatch", 0

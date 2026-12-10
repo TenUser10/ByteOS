@@ -14,6 +14,8 @@ KERNEL_OFFSET equ 0x1000
     call print_16
 
     call load_kernel
+    mov ax, 0x0e4b
+    int 0x10
     call switch_to_pm
 
     jmp $
@@ -28,9 +30,7 @@ KERNEL_OFFSET equ 0x1000
 BEGIN_PM:
     mov ebx, MSG_PM
     call print_32
-    mov eax, KERNEL_OFFSET
-    call eax
-    jmp $
+    jmp KERNEL_OFFSET
 
 BOOT_DRIVE db 0
 MSG_REAL db "ByteOS Booting...", 13, 10, 0
