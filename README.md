@@ -2,7 +2,7 @@
 
 A 32-bit x86 operating system featuring a VGA Mode 13h (`320x200`) graphical desktop, PS/2 mouse and keyboard input, CMOS RTC clock, command-line shell, ATA-backed note editor (`TWFS`), and integer calculator.
 
-![ByteOS Desktop](screenshots/desktop.png)
+![ByteOS Desktop](screenshots/desktop.svg)
 
 ## Key Features
 
